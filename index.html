@@ -1,0 +1,1115 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="format-detection" content="telephone=no">
+<!-- Added to the Home Screen, iOS launches this without Safari chrome. -->
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Devagar">
+<meta name="theme-color" media="(prefers-color-scheme: dark)"  content="#14161A">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#F2F0EA">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<link rel="icon" href="data:image/png;base64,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">
+<title>Devagar Português</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,500;1,6..72,300&family=Archivo:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+
+<style>
+/* ── Tokens. Dark-first by intent: this is opened on waking, in a dark room.
+   The bare :root therefore carries the DARK palette, and the light palette is
+   redefined in the two guarded blocks below — the same three-state pattern,
+   swapped consistently. ──────────────────────────────────────────────────── */
+:root {
+  --ground:    #14161A;   /* basalt */
+  --surface:   #1D2026;
+  --surface-2: #262A32;
+  --hair:      #333843;
+  --ink:       #E8E4DB;   /* limestone */
+  --ink-dim:   #9B9D97;
+  --ink-faint: #6B6E69;
+  --accent:    #4FB3A5;   /* Atlantic teal */
+  --accent-ink:#0C2E2A;
+  --good:      #7FA86B;   /* olive */
+  --good-bg:   #1C2A18;
+  --hard:      #C86F55;   /* brick */
+  --hard-bg:   #2C1A14;
+  --shadow:    0 1px 0 rgba(255,255,255,.03), 0 8px 24px rgba(0,0,0,.4);
+
+  --display: "Newsreader", "Iowan Old Style", Georgia, serif;
+  --ui:      "Archivo", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --mono:    "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, monospace;
+
+  color-scheme: dark;
+}
+@media (prefers-color-scheme: light) {
+  :root:not([data-theme="dark"]) {
+    --ground:    #F2F0EA;
+    --surface:   #FFFFFF;
+    --surface-2: #E9E6DE;
+    --hair:      #D6D2C7;
+    --ink:       #1B1E22;
+    --ink-dim:   #5E625E;
+    --ink-faint: #8C8F89;
+    --accent:    #1F7A6E;
+    --accent-ink:#FFFFFF;
+    --good:      #4D7A3C;
+    --good-bg:   #E4EEDC;
+    --hard:      #A6462E;
+    --hard-bg:   #F6E2DA;
+    --shadow:    0 1px 2px rgba(20,22,26,.05), 0 8px 24px rgba(20,22,26,.07);
+    color-scheme: light;
+  }
+}
+:root[data-theme="light"] {
+  --ground:    #F2F0EA;
+  --surface:   #FFFFFF;
+  --surface-2: #E9E6DE;
+  --hair:      #D6D2C7;
+  --ink:       #1B1E22;
+  --ink-dim:   #5E625E;
+  --ink-faint: #8C8F89;
+  --accent:    #1F7A6E;
+  --accent-ink:#FFFFFF;
+  --good:      #4D7A3C;
+  --good-bg:   #E4EEDC;
+  --hard:      #A6462E;
+  --hard-bg:   #F6E2DA;
+  --shadow:    0 1px 2px rgba(20,22,26,.05), 0 8px 24px rgba(20,22,26,.07);
+  color-scheme: light;
+}
+
+* { box-sizing: border-box; }
+html, body { height: 100%; }
+body {
+  margin: 0;
+  background: var(--ground);
+  color: var(--ink);
+  font-family: var(--ui);
+  font-size: 16px;
+  line-height: 1.5;
+  -webkit-text-size-adjust: 100%;
+  -webkit-tap-highlight-color: transparent;
+  overflow-x: hidden;
+}
+button { font: inherit; color: inherit; background: none; border: none; cursor: pointer; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+
+.app {
+  width: 100%;
+  max-width: 560px;
+  margin: 0 auto;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  padding: max(14px, env(safe-area-inset-top)) 18px
+           max(18px, env(safe-area-inset-bottom)) 18px;
+}
+.screen { display: none; flex: 1; flex-direction: column; }
+.screen.on { display: flex; }
+
+/* ── Shared bits ─────────────────────────────────────────────────────────── */
+.eyebrow {
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: .13em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+}
+.stack { display: flex; flex-direction: column; }
+.row   { display: flex; align-items: center; gap: 10px; }
+.spacer{ flex: 1; }
+
+.btn {
+  display: flex; align-items: center; justify-content: center; gap: 8px;
+  min-height: 56px; padding: 0 20px;
+  background: var(--accent); color: var(--accent-ink);
+  border-radius: 10px;
+  font-weight: 600; font-size: 17px;
+  transition: transform .12s ease, filter .12s ease;
+}
+.btn:active { transform: scale(.985); filter: brightness(1.06); }
+.btn.quiet {
+  background: transparent; color: var(--ink-dim);
+  border: 1px solid var(--hair); min-height: 48px; font-size: 15px; font-weight: 500;
+}
+
+/* ── Home ────────────────────────────────────────────────────────────────── */
+.greet {
+  font-family: var(--display);
+  font-weight: 300;
+  font-size: clamp(34px, 11vw, 46px);
+  line-height: 1.04;
+  letter-spacing: -.015em;
+  margin: 18px 0 2px;
+  text-wrap: balance;
+}
+.greet em { font-style: italic; color: var(--accent); }
+.greet-sub { color: var(--ink-dim); font-size: 15px; margin-bottom: 22px; }
+
+/* minmax(0,1fr), not 1fr: a bare 1fr track has an auto minimum and refuses to
+   shrink below its content, which pushes the third column off a narrow phone. */
+.plan {
+  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr));
+  background: var(--surface);
+  border: 1px solid var(--hair);
+  border-radius: 12px;
+  overflow: hidden;
+}
+.plan div { padding: 13px 12px 14px; min-width: 0; }
+.plan div + div { border-left: 1px solid var(--hair); }
+.plan b {
+  display: block;
+  font-family: var(--mono); font-weight: 500;
+  font-size: 26px; line-height: 1.1;
+  font-variant-numeric: tabular-nums;
+}
+.plan span { font-size: 11.5px; color: var(--ink-faint); letter-spacing: .04em; }
+.plan .is-new b  { color: var(--accent); }
+.plan .is-hard b { color: var(--hard); }
+
+.units { margin: 24px 0 0; display: flex; flex-direction: column; gap: 1px; }
+.unit {
+  display: grid; grid-template-columns: 22px minmax(0, 1fr) auto;
+  align-items: center; gap: 12px;
+  padding: 11px 2px;
+  border-bottom: 1px solid var(--hair);
+  text-align: left; width: 100%;
+}
+.unit-name, .plan span, .plan b { min-width: 0; overflow-wrap: break-word; }
+.bar, .lockmark { flex: 0 0 auto; }
+.unit:last-child { border-bottom: none; }
+.unit-n {
+  font-family: var(--mono); font-size: 11px; color: var(--ink-faint);
+  font-variant-numeric: tabular-nums;
+}
+.unit-name { font-size: 15px; font-weight: 500; }
+.unit-name small { display: block; font-weight: 400; font-size: 12.5px; color: var(--ink-faint); }
+.unit.locked .unit-name, .unit.locked .unit-n { color: var(--ink-faint); }
+.bar { width: 54px; height: 5px; border-radius: 3px; background: var(--surface-2); overflow: hidden; }
+.bar i { display: block; height: 100%; background: var(--good); border-radius: 3px; }
+.lockmark { font-family: var(--mono); font-size: 10px; color: var(--ink-faint); letter-spacing: .08em; }
+
+/* ── Session ─────────────────────────────────────────────────────────────── */
+.rail { display: flex; gap: 3px; margin: 4px 0 0; }
+.rail i {
+  flex: 1; height: 3px; border-radius: 2px; background: var(--surface-2);
+  transition: background .2s ease;
+}
+.rail i.done  { background: var(--good); }
+.rail i.miss  { background: var(--hard); }
+.rail i.here  { background: var(--accent); }
+
+.card {
+  flex: 1; display: flex; flex-direction: column; justify-content: center;
+  padding: 22px 0 10px; min-height: 0;
+}
+.prompt-kind { margin-bottom: 14px; }
+.word {
+  font-family: var(--display);
+  font-weight: 300;
+  font-size: clamp(44px, 15vw, 72px);
+  line-height: 1.02;
+  letter-spacing: -.02em;
+  overflow-wrap: break-word;
+  text-wrap: balance;
+}
+.word.phrase { font-size: clamp(30px, 8.6vw, 44px); line-height: 1.16; }
+.word .gap {
+  color: var(--accent);
+  border-bottom: 2px solid var(--accent);
+  padding: 0 .18em;
+}
+.word-en {
+  font-family: var(--ui); font-weight: 500;
+  font-size: clamp(26px, 7.4vw, 36px); line-height: 1.14;
+  letter-spacing: -.01em;
+}
+.hint { margin-top: 14px; font-size: 14px; color: var(--ink-faint); font-style: italic; }
+
+.options { display: flex; flex-direction: column; gap: 9px; }
+.opt {
+  display: flex; align-items: center; gap: 12px;
+  width: 100%; min-height: 58px; padding: 10px 15px;
+  background: var(--surface); border: 1px solid var(--hair);
+  border-radius: 11px; text-align: left;
+  font-size: 17px; line-height: 1.3;
+  transition: background .12s ease, border-color .12s ease, transform .12s ease;
+}
+.opt:active { transform: scale(.99); }
+.opt .mark {
+  flex: 0 0 auto; width: 20px;
+  font-family: var(--mono); font-size: 13px; color: var(--ink-faint);
+}
+.opt.pt { font-family: var(--display); font-size: 22px; font-weight: 300; }
+.opt.right { background: var(--good-bg); border-color: var(--good); }
+.opt.right .mark { color: var(--good); }
+.opt.wrong { background: var(--hard-bg); border-color: var(--hard); }
+.opt.wrong .mark { color: var(--hard); }
+.opt.muted { opacity: .4; }
+.opt[disabled] { cursor: default; }
+
+.verdict { margin-top: 14px; display: none; }
+.verdict.on { display: block; }
+.verdict-line { font-size: 15px; font-weight: 600; }
+.verdict-line.ok  { color: var(--good); }
+.verdict-line.no  { color: var(--hard); }
+.note {
+  margin-top: 8px; padding: 11px 13px;
+  background: var(--surface); border-left: 2px solid var(--accent);
+  border-radius: 0 8px 8px 0;
+  font-size: 14px; line-height: 1.45; color: var(--ink-dim);
+}
+.note b { color: var(--ink); font-weight: 600; }
+.note .eu {
+  display: inline-block; margin-bottom: 4px;
+  font-family: var(--mono); font-size: 10px; letter-spacing: .1em;
+  text-transform: uppercase; color: var(--accent);
+}
+
+/* ── Done ────────────────────────────────────────────────────────────────── */
+.tally { display: flex; flex-direction: column; gap: 1px; margin: 20px 0 0; }
+.tally-row {
+  display: grid; grid-template-columns: 1fr auto; gap: 14px; align-items: baseline;
+  padding: 12px 2px; border-bottom: 1px solid var(--hair);
+}
+.tally-row span { color: var(--ink-dim); font-size: 14.5px; }
+.tally-row b {
+  font-family: var(--mono); font-weight: 500; font-size: 17px;
+  font-variant-numeric: tabular-nums;
+}
+.chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+.chip {
+  font-family: var(--display); font-size: 17px; font-weight: 300;
+  padding: 5px 11px; border-radius: 7px;
+  background: var(--surface); border: 1px solid var(--hair);
+}
+.chip.hard { border-color: var(--hard); color: var(--hard); }
+
+/* ── Progress sheet ──────────────────────────────────────────────────────── */
+.sheet-head { display: flex; align-items: center; gap: 12px; margin-bottom: 4px; }
+.sheet-title { font-family: var(--display); font-weight: 300; font-size: 30px; letter-spacing: -.015em; }
+.backup {
+  width: 100%; min-height: 96px; margin-top: 8px;
+  background: var(--surface); color: var(--ink-dim);
+  border: 1px solid var(--hair); border-radius: 9px;
+  padding: 11px; font-family: var(--mono); font-size: 11px; line-height: 1.4;
+  resize: vertical;
+}
+.fine { font-size: 13px; color: var(--ink-faint); line-height: 1.5; }
+
+.topbar { display: flex; align-items: center; gap: 8px; min-height: 34px; }
+.iconbtn {
+  display: flex; align-items: center; justify-content: center;
+  width: 38px; height: 38px; margin-right: -8px;
+  border-radius: 9px; color: var(--ink-dim); font-size: 19px;
+}
+.iconbtn:active { background: var(--surface); }
+
+.foot { margin-top: 18px; display: flex; flex-direction: column; gap: 9px; }
+
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; animation: none !important; }
+}
+</style>
+<style>
+/* Baseline reset. [hidden] must beat the component classes: several controls
+   here are .btn (display:flex) toggled via the hidden attribute, and a class
+   selector outranks the user-agent [hidden] rule. */
+*, *::before, *::after { box-sizing: border-box; }
+img, svg { max-width: 100%; height: auto; }
+[hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<div class="app">
+
+  <!-- ══ HOME ══════════════════════════════════════════════════════════ -->
+  <section class="screen on" id="s-home">
+    <div class="topbar">
+      <span class="eyebrow" id="streak">—</span>
+      <span class="spacer"></span>
+      <button class="iconbtn" id="go-prog" aria-label="Progress and backup">◴</button>
+      <button class="iconbtn" id="go-theme" aria-label="Switch light or dark">◐</button>
+    </div>
+
+    <h1 class="greet" id="greet">Bom dia.</h1>
+    <p class="greet-sub" id="greet-sub">Ten minutes of reading. No sound, ever.</p>
+
+    <div class="plan">
+      <div class="is-hard"><b id="n-hard">0</b><span>to firm up</span></div>
+      <div><b id="n-due">0</b><span>due today</span></div>
+      <div class="is-new"><b id="n-new">0</b><span>new</span></div>
+    </div>
+
+    <div class="units" id="units"></div>
+
+    <span class="spacer"></span>
+    <div class="foot">
+      <button class="btn" id="start">Começar</button>
+      <p class="fine" id="home-fine"></p>
+    </div>
+  </section>
+
+  <!-- ══ SESSION ═══════════════════════════════════════════════════════ -->
+  <section class="screen" id="s-play">
+    <div class="topbar">
+      <span class="eyebrow" id="play-count">1 / 20</span>
+      <span class="spacer"></span>
+      <button class="iconbtn" id="quit" aria-label="End session">✕</button>
+    </div>
+    <div class="rail" id="rail"></div>
+
+    <div class="card">
+      <span class="eyebrow prompt-kind" id="kind">What does this mean?</span>
+      <div id="prompt"></div>
+      <p class="hint" id="hint" hidden></p>
+    </div>
+
+    <div class="options" id="options"></div>
+
+    <div class="verdict" id="verdict">
+      <p class="verdict-line" id="verdict-line"></p>
+      <div class="note" id="note" hidden></div>
+    </div>
+
+    <div class="foot">
+      <button class="btn" id="next" hidden>Continuar</button>
+    </div>
+  </section>
+
+  <!-- ══ DONE ══════════════════════════════════════════════════════════ -->
+  <section class="screen" id="s-done">
+    <div class="topbar"><span class="eyebrow">Session complete</span></div>
+    <h1 class="greet" id="done-head">Até amanhã.</h1>
+    <p class="greet-sub" id="done-sub"></p>
+
+    <div class="tally" id="tally"></div>
+    <div id="done-chips"></div>
+
+    <span class="spacer"></span>
+    <div class="foot">
+      <button class="btn quiet" id="done-home">Back to start</button>
+      <p class="fine" id="done-fine"></p>
+    </div>
+  </section>
+
+  <!-- ══ PROGRESS ══════════════════════════════════════════════════════ -->
+  <section class="screen" id="s-prog">
+    <div class="topbar">
+      <span class="eyebrow">Progress</span>
+      <span class="spacer"></span>
+      <button class="iconbtn" id="prog-close" aria-label="Close">✕</button>
+    </div>
+    <div class="sheet-head"><h2 class="sheet-title">Onde estás</h2></div>
+
+    <div class="tally" id="prog-tally"></div>
+
+    <div class="sheet-head" style="margin-top:26px">
+      <h2 class="sheet-title">Backup</h2>
+    </div>
+    <p class="fine">
+      Progress is stored on this device only. Copy this text somewhere safe now and then —
+      clearing Safari's website data would otherwise wipe it. To restore, paste a saved
+      copy back in and press Restore.
+    </p>
+    <textarea class="backup" id="backup" spellcheck="false" aria-label="Progress backup data"></textarea>
+    <div class="foot">
+      <button class="btn quiet" id="restore">Restore from pasted text</button>
+      <button class="btn quiet" id="reset">Start over from zero</button>
+      <p class="fine" id="prog-msg"></p>
+    </div>
+  </section>
+
+</div>
+
+<script>
+/* ════════════════════════════════════════════════════════════════════════
+   DEVAGAR PORTUGUÊS — a silent, adaptive European Portuguese reading trainer.
+
+   Reading only: nothing here plays audio or asks you to produce a sound.
+   Everything is tap-to-answer.
+
+   The engine is a Leitner system (boxes 0–6) over day-indexed intervals, with
+   three adaptivity signals: correctness, response latency, and the size of the
+   current shaky pile. New material is gated on demonstrated mastery, so it
+   genuinely builds up slowly rather than on a fixed schedule.
+   ════════════════════════════════════════════════════════════════════════ */
+
+/* ── Curriculum ──────────────────────────────────────────────────────────
+   European Portuguese throughout. Where a word differs from Brazilian
+   Portuguese the note says so, because that difference is the whole point
+   of learning the European variant.                                        */
+const UNITS = [
+  { n: 1,  name: "Primeiras palavras", gloss: "the first ten words" },
+  { n: 2,  name: "Cumprimentos",       gloss: "greetings and politeness" },
+  { n: 3,  name: "Eu e tu",            gloss: "people, and to be" },
+  { n: 4,  name: "O, a, um, uma",      gloss: "articles and gender" },
+  { n: 5,  name: "Perguntas",          gloss: "question words" },
+  { n: 6,  name: "Números",            gloss: "counting" },
+  { n: 7,  name: "No café",            gloss: "ordering a drink" },
+  { n: 8,  name: "À mesa",             gloss: "food and meals" },
+  { n: 9,  name: "Na cidade",          gloss: "getting around" },
+  { n: 10, name: "Tempo",              gloss: "when things happen" },
+  { n: 11, name: "Verbos do dia-a-dia",gloss: "everyday verbs" },
+  { n: 12, name: "Ser ou estar",       gloss: "the two kinds of to be" },
+  { n: 13, name: "Frases úteis",       gloss: "phrases that get things done" },
+  { n: 14, name: "Estou a fazer",      gloss: "what you are doing now" },
+  { n: 15, name: "Saúde",              gloss: "doctor and pharmacy" }
+];
+
+/* pt, en, unit, optional note, optional cloze frame (___ marks the gap) */
+const ITEMS = [
+  // 1 — Primeiras palavras
+  { pt:"sim", en:"yes", u:1 },
+  { pt:"não", en:"no / not", u:1, note:"Also the all-purpose negative: <b>não percebo</b> — I don't understand." },
+  { pt:"e", en:"and", u:1 },
+  { pt:"ou", en:"or", u:1 },
+  { pt:"com", en:"with", u:1 },
+  { pt:"sem", en:"without", u:1 },
+  { pt:"muito", en:"very / a lot", u:1 },
+  { pt:"pouco", en:"a little / few", u:1 },
+  { pt:"bom", en:"good", u:1, note:"Masculine. The feminine is <b>boa</b> — hence <b>bom dia</b> but <b>boa tarde</b>." },
+  { pt:"mau", en:"bad", u:1 },
+
+  // 2 — Cumprimentos
+  { pt:"olá", en:"hello", u:2 },
+  { pt:"bom dia", en:"good morning", u:2, note:"Used until about midday. Literally 'good day'." },
+  { pt:"boa tarde", en:"good afternoon", u:2, note:"<b>Tarde</b> is feminine, so <b>boa</b>, not <b>bom</b>." },
+  { pt:"boa noite", en:"good evening / good night", u:2, note:"Both an arrival and a departure — it covers hello and goodbye after dark." },
+  { pt:"adeus", en:"goodbye", u:2 },
+  { pt:"obrigado", en:"thank you (said by a man)", u:2, eu:true, note:"It agrees with <b>who is speaking</b>, not who is thanked. A man always says <b>obrigado</b>; a woman says <b>obrigada</b>." },
+  { pt:"obrigada", en:"thank you (said by a woman)", u:2, note:"Same word, agreeing with a female speaker." },
+  { pt:"se faz favor", en:"please", u:2, eu:true, note:"The characteristically Portuguese form, heard constantly in cafés and shops. <b>Por favor</b> also works and is understood everywhere." },
+  { pt:"desculpe", en:"sorry / excuse me", u:2, note:"For apologising, or for getting someone's attention." },
+  { pt:"com licença", en:"excuse me (to get past)", u:2, note:"Used to move through a crowd, not to apologise." },
+
+  // 3 — Eu e tu
+  { pt:"eu", en:"I", u:3 },
+  { pt:"tu", en:"you (familiar)", u:3, eu:true, note:"Alive and well in Portugal, with its own verb forms. Brazilian Portuguese has largely replaced it with <b>você</b>." },
+  { pt:"você", en:"you (polite)", u:3, note:"In Portugal this is more formal and slightly distancing — with strangers, many people use the person's title instead." },
+  { pt:"ele", en:"he", u:3 },
+  { pt:"ela", en:"she", u:3 },
+  { pt:"nós", en:"we", u:3 },
+  { pt:"sou", en:"I am", u:3, note:"From <b>ser</b> — permanent things: <b>sou inglês</b>." },
+  { pt:"és", en:"you are (familiar)", u:3, eu:true, note:"The <b>tu</b> form. You will not hear this in Brazil." },
+  { pt:"é", en:"he / she / it is", u:3 },
+  { pt:"somos", en:"we are", u:3 },
+
+  // 4 — Artigos
+  { pt:"o", en:"the (masculine)", u:4, note:"Every noun has a gender, and the article has to match: <b>o pão</b>, <b>a água</b>." },
+  { pt:"a", en:"the (feminine)", u:4 },
+  { pt:"os", en:"the (masculine plural)", u:4 },
+  { pt:"as", en:"the (feminine plural)", u:4 },
+  { pt:"um", en:"a / one (masculine)", u:4 },
+  { pt:"uma", en:"a / one (feminine)", u:4 },
+  { pt:"do", en:"of the (masculine)", u:4, note:"<b>de</b> + <b>o</b> contract to <b>do</b>. Portuguese contracts these constantly: <b>da</b>, <b>no</b>, <b>na</b>, <b>ao</b>." },
+  { pt:"na", en:"in the (feminine)", u:4, note:"<b>em</b> + <b>a</b>. So <b>na rua</b> — in the street." },
+
+  // 5 — Perguntas
+  { pt:"quem", en:"who", u:5 },
+  { pt:"o quê", en:"what", u:5 },
+  { pt:"onde", en:"where", u:5 },
+  { pt:"quando", en:"when", u:5 },
+  { pt:"porquê", en:"why", u:5, note:"As a standalone question. In the middle of a sentence it is written <b>porque</b>: <b>porque não?</b>" },
+  { pt:"como", en:"how", u:5 },
+  { pt:"quanto", en:"how much", u:5 },
+  { pt:"qual", en:"which", u:5 },
+
+  // 6 — Números
+  { pt:"um", en:"one", u:6 },
+  { pt:"dois", en:"two", u:6 },
+  { pt:"três", en:"three", u:6 },
+  { pt:"quatro", en:"four", u:6 },
+  { pt:"cinco", en:"five", u:6 },
+  { pt:"seis", en:"six", u:6 },
+  { pt:"sete", en:"seven", u:6 },
+  { pt:"oito", en:"eight", u:6 },
+  { pt:"nove", en:"nine", u:6 },
+  { pt:"dez", en:"ten", u:6 },
+  { pt:"vinte", en:"twenty", u:6 },
+  { pt:"cem", en:"one hundred", u:6 },
+
+  // 7 — No café
+  { pt:"café", en:"coffee", u:7, eu:true, note:"Ask for <b>um café</b> and you get an espresso. In Lisbon it is also <b>uma bica</b>." },
+  { pt:"chá", en:"tea", u:7 },
+  { pt:"água", en:"water", u:7, note:"Feminine, despite starting with a stressed A: <b>a água</b>." },
+  { pt:"pão", en:"bread", u:7, note:"The <b>ão</b> ending is the signature Portuguese nasal sound — and a very common ending." },
+  { pt:"leite", en:"milk", u:7 },
+  { pt:"sumo", en:"juice", u:7, eu:true, note:"European Portuguese. Brazilians say <b>suco</b>." },
+  { pt:"cerveja", en:"beer", u:7 },
+  { pt:"vinho", en:"wine", u:7 },
+  { pt:"a conta", en:"the bill", u:7, note:"<b>A conta, se faz favor</b> — the bill, please." },
+  { pt:"chávena", en:"cup", u:7, eu:true, note:"European Portuguese. Brazilians say <b>xícara</b>." },
+  { pt:"copo", en:"glass", u:7 },
+  { pt:"mesa", en:"table", u:7 },
+
+  // 8 — À mesa
+  { pt:"pequeno-almoço", en:"breakfast", u:8, eu:true, note:"Literally 'little lunch'. Brazilians say <b>café da manhã</b> — this is one of the clearest giveaways between the two." },
+  { pt:"almoço", en:"lunch", u:8 },
+  { pt:"jantar", en:"dinner", u:8 },
+  { pt:"queijo", en:"cheese", u:8 },
+  { pt:"fiambre", en:"cooked ham", u:8, eu:true, note:"European Portuguese for the boiled ham in a <b>tosta mista</b>. Cured ham is <b>presunto</b>." },
+  { pt:"peixe", en:"fish", u:8 },
+  { pt:"carne", en:"meat", u:8 },
+  { pt:"arroz", en:"rice", u:8 },
+  { pt:"batata", en:"potato", u:8 },
+  { pt:"ovo", en:"egg", u:8 },
+  { pt:"fruta", en:"fruit", u:8 },
+  { pt:"sal", en:"salt", u:8 },
+
+  // 9 — Na cidade
+  { pt:"rua", en:"street", u:9 },
+  { pt:"praça", en:"square", u:9, note:"The <b>ç</b> is always a soft S sound — never a K." },
+  { pt:"loja", en:"shop", u:9 },
+  { pt:"mercado", en:"market", u:9 },
+  { pt:"farmácia", en:"pharmacy", u:9, note:"The green cross. In Portugal pharmacists handle a lot that elsewhere needs a doctor." },
+  { pt:"correios", en:"post office", u:9 },
+  { pt:"comboio", en:"train", u:9, eu:true, note:"European Portuguese. Brazilians say <b>trem</b>." },
+  { pt:"autocarro", en:"bus", u:9, eu:true, note:"European Portuguese. Brazilians say <b>ônibus</b>." },
+  { pt:"elétrico", en:"tram", u:9, eu:true, note:"The Lisbon trams. Literally 'electric'." },
+  { pt:"carro", en:"car", u:9 },
+  { pt:"casa de banho", en:"bathroom / toilet", u:9, eu:true, note:"European Portuguese. Brazilians say <b>banheiro</b>, which in Portugal suggests a lifeguard." },
+  { pt:"à direita", en:"on the right", u:9 },
+  { pt:"à esquerda", en:"on the left", u:9 },
+
+  // 10 — Tempo
+  { pt:"hoje", en:"today", u:10 },
+  { pt:"amanhã", en:"tomorrow", u:10, note:"Two nasal vowels in one word — the <b>ã</b> is the sound English has no letter for." },
+  { pt:"ontem", en:"yesterday", u:10 },
+  { pt:"agora", en:"now", u:10 },
+  { pt:"sempre", en:"always", u:10 },
+  { pt:"nunca", en:"never", u:10 },
+  { pt:"manhã", en:"morning", u:10 },
+  { pt:"tarde", en:"afternoon / late", u:10, note:"The same word does both jobs: <b>boa tarde</b>, but also <b>é tarde</b> — it's late." },
+  { pt:"noite", en:"night", u:10 },
+  { pt:"semana", en:"week", u:10 },
+  { pt:"mês", en:"month", u:10 },
+  { pt:"ano", en:"year", u:10 },
+
+  // 11 — Verbos
+  { pt:"ser", en:"to be (permanently)", u:11 },
+  { pt:"estar", en:"to be (right now)", u:11 },
+  { pt:"ter", en:"to have", u:11 },
+  { pt:"ir", en:"to go", u:11 },
+  { pt:"fazer", en:"to do / to make", u:11 },
+  { pt:"querer", en:"to want", u:11 },
+  { pt:"poder", en:"to be able / can", u:11 },
+  { pt:"saber", en:"to know", u:11 },
+  { pt:"ver", en:"to see", u:11 },
+  { pt:"comer", en:"to eat", u:11 },
+  { pt:"beber", en:"to drink", u:11 },
+  { pt:"falar", en:"to speak", u:11 },
+  { pt:"perceber", en:"to understand", u:11, eu:true, note:"The everyday Portuguese word. Brazilians reach for <b>entender</b> — which is understood here too." },
+  { pt:"gostar", en:"to like", u:11, note:"Always with <b>de</b>: <b>gosto de café</b> — I like coffee." },
+
+  // 12 — Ser ou estar
+  { pt:"sou inglês", en:"I am English", u:12, note:"<b>Ser</b>, because nationality doesn't change." },
+  { pt:"estou cansado", en:"I am tired", u:12, note:"<b>Estar</b>, because it is a state you are in today." },
+  { pt:"ele é alto", en:"he is tall", u:12, note:"<b>Ser</b> — a lasting quality." },
+  { pt:"ela está doente", en:"she is ill", u:12, note:"<b>Estar</b> — a condition, hopefully temporary." },
+  { pt:"está bem", en:"it's fine / OK", u:12, note:"One of the most useful phrases in the language. Often shortened in speech to <b>'tá bem</b>." },
+  { pt:"onde fica", en:"where is (located)", u:12, note:"For fixed places, Portuguese prefers <b>ficar</b>: <b>onde fica a estação?</b>" },
+
+  // 13 — Frases úteis
+  { pt:"Quanto custa?", en:"How much does it cost?", u:13, phrase:true },
+  { pt:"Onde fica a casa de banho?", en:"Where is the bathroom?", u:13, phrase:true },
+  { pt:"Não percebo.", en:"I don't understand.", u:13, phrase:true, eu:true, note:"The single most useful sentence you can carry." },
+  { pt:"Pode repetir, se faz favor?", en:"Could you repeat that, please?", u:13, phrase:true },
+  { pt:"Fala inglês?", en:"Do you speak English?", u:13, phrase:true },
+  { pt:"Queria um café, se faz favor.", en:"I'd like a coffee, please.", u:13, phrase:true, note:"<b>Queria</b> — 'I would like' — is softer and more polite than <b>quero</b>, 'I want'." },
+  { pt:"Quanto é?", en:"How much is it?", u:13, phrase:true },
+  { pt:"Só um momento.", en:"Just a moment.", u:13, phrase:true },
+  { pt:"Está aberto?", en:"Is it open?", u:13, phrase:true },
+  { pt:"Tem mesa para dois?", en:"Do you have a table for two?", u:13, phrase:true },
+
+  // 14 — Estou a fazer
+  { pt:"estou a comer", en:"I am eating", u:14, phrase:true, eu:true, note:"THE European giveaway. Portugal uses <b>estar a</b> + infinitive; Brazil uses the gerund, <b>estou comendo</b>. Get this one right and you sound like you learned here." },
+  { pt:"estás a falar", en:"you are speaking", u:14, phrase:true, eu:true },
+  { pt:"ele está a trabalhar", en:"he is working", u:14, phrase:true, eu:true },
+  { pt:"estamos a aprender", en:"we are learning", u:14, phrase:true, eu:true },
+  { pt:"estou a aprender português", en:"I am learning Portuguese", u:14, phrase:true, eu:true, note:"Worth having ready — it buys patience from everyone you say it to." },
+
+  // 15 — Saúde
+  { pt:"médico", en:"doctor", u:15 },
+  { pt:"consulta", en:"appointment / consultation", u:15 },
+  { pt:"marcação", en:"booking", u:15, note:"<b>Marcar uma consulta</b> — to book an appointment." },
+  { pt:"receita", en:"prescription", u:15, note:"The same word also means a recipe." },
+  { pt:"dor", en:"pain", u:15 },
+  { pt:"análises", en:"blood tests / lab work", u:15, eu:true, note:"What a Portuguese lab calls the panel: <b>análises clínicas</b>." },
+  { pt:"tensão arterial", en:"blood pressure", u:15, eu:true, note:"European Portuguese. Brazilians say <b>pressão arterial</b>." },
+  { pt:"jejum", en:"fasting", u:15, note:"<b>Em jejum</b> — fasting. You will see it on every blood-test request." },
+  { pt:"sangue", en:"blood", u:15 },
+  { pt:"comprimido", en:"tablet / pill", u:15 }
+];
+
+ITEMS.forEach((it, i) => { it.id = "i" + i; });
+
+/* ── Settings ──────────────────────────────────────────────────────────── */
+const CFG = {
+  sessionMax:   20,   // items per morning
+  newPerDay:     6,   // ceiling on brand-new words
+  shakyCeiling: 12,   // if this many items are still weak, introduce nothing new
+  unlockBox:     3,   // box that counts as "known" for unlocking the next unit
+  unlockShare: .75,   // share of a unit that must be known to unlock the next
+  fastMs:     4000,   // answered this quickly and correctly = solid
+  slowMs:     9000    // correct but slower than this = promote, but cautiously
+};
+// Box → days until the item comes back. Box 0 returns inside the same session.
+const INTERVAL = [0, 1, 2, 4, 8, 16, 32];
+
+/* ── Storage ───────────────────────────────────────────────────────────── */
+const KEY = "devagar.v1";
+const today = () => {
+  const d = new Date();
+  return Math.floor((d - d.getTimezoneOffset() * 60000) / 86400000);
+};
+
+function blank() {
+  return { items: {}, lastDay: null, streak: 0, days: 0, history: [], theme: null };
+}
+function load() {
+  try {
+    const raw = localStorage.getItem(KEY);
+    if (!raw) return blank();
+    const s = JSON.parse(raw);
+    return Object.assign(blank(), s);
+  } catch (e) { return blank(); }
+}
+function save() {
+  try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { /* private mode */ }
+}
+let S = load();
+
+/* An item's record, created lazily the first time it is shown. */
+function rec(id) {
+  if (!S.items[id]) S.items[id] = { box: 0, due: 0, seen: 0, right: 0, lapses: 0, new: true };
+  return S.items[id];
+}
+const isSeen  = id => !!S.items[id] && S.items[id].seen > 0;
+const isShaky = id => isSeen(id) && S.items[id].box <= 1;
+const isKnown = id => isSeen(id) && S.items[id].box >= CFG.unlockBox;
+
+/* ── Unit gating ───────────────────────────────────────────────────────── */
+function unitItems(n) { return ITEMS.filter(i => i.u === n); }
+function unitShare(n) {
+  const list = unitItems(n);
+  return list.filter(i => isKnown(i.id)).length / list.length;
+}
+/* A unit is open if every earlier unit has passed the mastery share. */
+function unlockedUpTo() {
+  let open = 1;
+  for (const u of UNITS) {
+    if (unitShare(u.n) >= CFG.unlockShare) open = u.n + 1;
+    else break;
+  }
+  return Math.min(open, UNITS.length);
+}
+
+/* ── Building the morning's queue ──────────────────────────────────────── */
+function dueItems() {
+  const t = today();
+  return ITEMS.filter(i => isSeen(i.id) && S.items[i.id].due <= t);
+}
+function shakyCount() { return ITEMS.filter(i => isShaky(i.id)).length; }
+
+/* How many new words today — the core adaptive decision.
+   Held back when there is already a pile of weak material, or when the last
+   session went badly. This is what makes it build slowly rather than on
+   a fixed drip.                                                            */
+function newAllowance() {
+  const shaky = shakyCount();
+  if (shaky >= CFG.shakyCeiling) return 0;
+  const last = S.history[S.history.length - 1];
+  let n = CFG.newPerDay;
+  if (last && last.asked >= 8 && last.right / last.asked < 0.7) n = 3;
+  if (shaky >= CFG.shakyCeiling * 0.6) n = Math.min(n, 3);
+  return n;
+}
+function newItems(limit) {
+  if (limit <= 0) return [];
+  const open = unlockedUpTo();
+  return ITEMS.filter(i => i.u <= open && !isSeen(i.id)).slice(0, limit);
+}
+
+function buildQueue() {
+  const due = dueItems().sort((a, b) => {
+    const A = S.items[a.id], B = S.items[b.id];
+    return A.box - B.box || A.due - B.due;        // weakest and most overdue first
+  });
+  const fresh = newItems(newAllowance());
+  const room  = Math.max(0, CFG.sessionMax - fresh.length);
+  const queue = due.slice(0, room).concat(fresh);
+  // Interleave so new words aren't all bunched at the end
+  for (let i = queue.length - 1; i > 0; i--) {
+    if (Math.random() < 0.35) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [queue[i], queue[j]] = [queue[j], queue[i]];
+    }
+  }
+  return queue;
+}
+
+/* ── Question construction ─────────────────────────────────────────────── */
+/* Four silent, tap-only formats. A brand-new item always arrives as pt→en so
+   the first encounter is a reading one.                                     */
+function makeQuestion(item) {
+  const r = rec(item.id);
+  const pool = ITEMS.filter(o =>
+    o.id !== item.id && !!o.phrase === !!item.phrase &&
+    (Math.abs(o.u - item.u) <= 2 || isSeen(o.id))
+  );
+  const distractors = shuffle(pool).slice(0, 3);
+  const fill = n => shuffle(distractors.concat([item])).slice(0, Math.max(2, n));
+
+  let mode = "pt2en";
+  if (!r.new) {
+    const roll = Math.random();
+    if (item.phrase)      mode = roll < 0.75 ? "pt2en" : "en2pt";
+    else if (roll < 0.52) mode = "pt2en";
+    else if (roll < 0.82) mode = "en2pt";
+    else                  mode = "cloze";
+  }
+  if (mode === "cloze" && item.pt.split(" ").length < 2) mode = "en2pt";
+
+  if (mode === "en2pt") {
+    return {
+      kind: "Which is the Portuguese?",
+      promptHTML: `<div class="word-en">${esc(item.en)}</div>`,
+      options: fill(4).map(o => ({ label: o.pt, pt: true, correct: o.id === item.id }))
+    };
+  }
+  if (mode === "cloze") {
+    const words = item.pt.split(" ");
+    const gi = words.length - 1;
+    const answer = words[gi];
+    const frame = words.map((w, i) => i === gi ? '<span class="gap">?</span>' : esc(w)).join(" ");
+    const opts = shuffle(
+      shuffle(ITEMS.filter(o => o.u === item.u && o.id !== item.id && !o.phrase))
+        .slice(0, 3).map(o => o.pt.split(" ").pop()).concat([answer])
+    );
+    return {
+      kind: "Complete the phrase",
+      promptHTML: `<div class="word phrase">${frame}</div>`,
+      hint: item.en,
+      options: opts.map(w => ({ label: w, pt: true, correct: w === answer }))
+    };
+  }
+  return {
+    kind: item.phrase ? "What does this phrase mean?" : "What does this mean?",
+    promptHTML: `<div class="word${item.phrase ? " phrase" : ""}">${esc(item.pt)}</div>`,
+    options: fill(4).map(o => ({ label: o.en, correct: o.id === item.id }))
+  };
+}
+
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;" }[c]));
+function shuffle(a) {
+  const x = a.slice();
+  for (let i = x.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [x[i], x[j]] = [x[j], x[i]];
+  }
+  return x;
+}
+
+/* ── Grading ───────────────────────────────────────────────────────────── */
+function grade(item, correct, ms) {
+  const r = rec(item.id);
+  const t = today();
+  r.seen++; r.new = false;
+  if (correct) {
+    r.right++;
+    r.box = Math.min(INTERVAL.length - 1, r.box + 1);
+    // Latency is the second adaptivity signal. A slow correct answer still
+    // counts as correct, but it is weaker evidence than a fast one, so the
+    // item comes back in half the time.
+    const days = INTERVAL[r.box];
+    r.due = t + (ms >= CFG.slowMs ? Math.max(1, Math.floor(days / 2)) : days);
+  } else {
+    r.lapses++;
+    r.box = Math.max(0, r.box - 2);
+    r.due = t;                       // back today, and re-queued in this session
+  }
+  return r;
+}
+
+/* ════════════════════════════════════════════════════════════════════════
+   UI
+   ════════════════════════════════════════════════════════════════════════ */
+const $ = id => document.getElementById(id);
+const show = id => {
+  document.querySelectorAll(".screen").forEach(s => s.classList.toggle("on", s.id === id));
+  window.scrollTo(0, 0);
+};
+
+/* Theme: follows the phone unless overridden here. */
+function applyTheme() {
+  if (S.theme) document.documentElement.setAttribute("data-theme", S.theme);
+  else document.documentElement.removeAttribute("data-theme");
+}
+applyTheme();
+$("go-theme").addEventListener("click", () => {
+  const dark = !matchMedia("(prefers-color-scheme: light)").matches;
+  const now = S.theme || (dark ? "dark" : "light");
+  S.theme = now === "dark" ? "light" : "dark";
+  applyTheme(); save();
+});
+
+/* ── Home ──────────────────────────────────────────────────────────────── */
+function greeting() {
+  const h = new Date().getHours();
+  if (h < 13) return ["Bom dia.", "good morning"];
+  if (h < 20) return ["Boa tarde.", "good afternoon"];
+  return ["Boa noite.", "good evening"];
+}
+
+function renderHome() {
+  const [g] = greeting();
+  $("greet").innerHTML = esc(g.slice(0, -1)) + "<em>.</em>";
+
+  const due   = dueItems().length;
+  const shaky = shakyCount();
+  const fresh = newItems(newAllowance()).length;
+  $("n-due").textContent  = due;
+  $("n-hard").textContent = shaky;
+  $("n-new").textContent  = fresh;
+
+  const total = ITEMS.length;
+  const known = ITEMS.filter(i => isKnown(i.id)).length;
+  $("streak").textContent =
+    (S.streak > 0 ? S.streak + (S.streak === 1 ? " day · " : " days · ") : "") +
+    known + "/" + total + " words known";
+
+  $("greet-sub").textContent = S.days === 0
+    ? "Ten quiet minutes. Reading only — no sound, and nothing to say out loud."
+    : (due + fresh === 0
+        ? "Nothing is due. Anything you do now is a bonus."
+        : "Reading only. Tap your answer; nothing here makes a sound.");
+
+  $("start").textContent = (due + fresh === 0 && S.days > 0) ? "Practise anyway" : "Começar";
+
+  // Unit list
+  const open = unlockedUpTo();
+  $("units").innerHTML = UNITS.map(u => {
+    const list = unitItems(u.n);
+    const kn = list.filter(i => isKnown(i.id)).length;
+    const pct = Math.round(kn / list.length * 100);
+    const locked = u.n > open;
+    return `<div class="unit${locked ? " locked" : ""}">
+      <span class="unit-n">${String(u.n).padStart(2, "0")}</span>
+      <span class="unit-name">${esc(u.name)}<small>${esc(u.gloss)}</small></span>
+      ${locked
+        ? `<span class="lockmark">LOCKED</span>`
+        : `<span class="bar" role="img" aria-label="${pct}% known"><i style="width:${pct}%"></i></span>`}
+    </div>`;
+  }).join("");
+
+  $("home-fine").textContent = shaky >= CFG.shakyCeiling
+    ? "No new words today — there's enough to firm up first. That's deliberate."
+    : "";
+  show("s-home");
+}
+
+/* ── Session ───────────────────────────────────────────────────────────── */
+let Q = [], at = 0, shownAt = 0, answered = false, log = [], marks = [];
+
+function startSession() {
+  Q = buildQueue();
+  if (!Q.length) Q = shuffle(ITEMS.filter(i => i.u <= unlockedUpTo())).slice(0, 10);
+  at = 0; log = []; marks = Q.map(() => "");
+  renderRail();
+  show("s-play");
+  ask();
+}
+
+function renderRail() {
+  $("rail").innerHTML = Q.map((_, i) =>
+    `<i class="${marks[i] || (i === at ? "here" : "")}"></i>`).join("");
+  $("play-count").textContent = Math.min(at + 1, Q.length) + " / " + Q.length;
+}
+
+function ask() {
+  if (at >= Q.length) return finish();
+  const item = Q[at];
+  const q = makeQuestion(item);
+  answered = false;
+  shownAt = performance.now();
+
+  $("kind").textContent = q.kind;
+  $("prompt").innerHTML = q.promptHTML;
+  const hint = $("hint");
+  if (q.hint) { hint.textContent = q.hint; hint.hidden = false; } else { hint.hidden = true; }
+
+  $("verdict").classList.remove("on");
+  $("note").hidden = true;
+  $("next").hidden = true;
+
+  $("options").innerHTML = q.options.map((o, i) =>
+    `<button class="opt${o.pt ? " pt" : ""}" data-i="${i}">
+       <span class="mark">${"ABCD"[i]}</span><span>${esc(o.label)}</span>
+     </button>`).join("");
+
+  [...$("options").children].forEach((btn, i) => {
+    btn.addEventListener("click", () => choose(i, q, item), { once: true });
+  });
+  renderRail();
+}
+
+function choose(i, q, item) {
+  if (answered) return;
+  answered = true;
+  const ms = performance.now() - shownAt;
+  const correct = !!q.options[i].correct;
+
+  [...$("options").children].forEach((btn, j) => {
+    btn.disabled = true;
+    if (q.options[j].correct) btn.classList.add("right");
+    else if (j === i)        btn.classList.add("wrong");
+    else                     btn.classList.add("muted");
+  });
+
+  const before = rec(item.id).box;
+  grade(item, correct, ms);
+  const after = rec(item.id).box;
+  marks[at] = correct ? "done" : "miss";
+  log.push({ item, correct, ms, before, after });
+
+  const line = $("verdict-line");
+  if (correct) {
+    line.className = "verdict-line ok";
+    line.textContent = ms >= CFG.slowMs ? "Right — but let's see it again soon." : "Certo.";
+  } else {
+    line.className = "verdict-line no";
+    line.textContent = item.phrase ? item.pt + " — " + item.en : item.pt + " = " + item.en;
+  }
+
+  // The teaching beat: show the note on a miss, or on the first correct sighting.
+  const first = rec(item.id).seen === 1;
+  if (item.note && (!correct || first)) {
+    $("note").innerHTML =
+      (item.eu ? `<span class="eu">European Portuguese</span><br>` : "") + item.note;
+    $("note").hidden = false;
+  } else if (item.eu && !correct) {
+    $("note").innerHTML = `<span class="eu">European Portuguese</span><br>Specific to Portugal.`;
+    $("note").hidden = false;
+  }
+
+  // A missed item comes back later in the same session.
+  if (!correct && Q.length < CFG.sessionMax + 6) {
+    Q.splice(Math.min(Q.length, at + 3 + Math.floor(Math.random() * 3)), 0, item);
+    marks.splice(Math.min(marks.length, at + 3), 0, "");
+  }
+
+  $("verdict").classList.add("on");
+  $("next").hidden = false;
+  $("next").textContent = at + 1 >= Q.length ? "Terminar" : "Continuar";
+  $("next").focus({ preventScroll: true });
+  renderRail();
+  save();
+}
+
+$("next").addEventListener("click", () => { at++; ask(); });
+$("start").addEventListener("click", startSession);
+$("quit").addEventListener("click", () => { if (log.length) finish(); else renderHome(); });
+
+/* ── Done ──────────────────────────────────────────────────────────────── */
+function finish() {
+  const asked = log.length;
+  const right = log.filter(l => l.correct).length;
+  const t = today();
+
+  if (S.lastDay !== t) {
+    S.streak = (S.lastDay === t - 1) ? S.streak + 1 : 1;
+    S.lastDay = t;
+    S.days++;
+  }
+  S.history.push({ day: t, asked, right });
+  if (S.history.length > 120) S.history = S.history.slice(-120);
+  save();
+
+  const learned = [...new Set(log.filter(l => l.before === 0 && l.after > 0).map(l => l.item.pt))];
+  const stuck   = [...new Set(log.filter(l => !l.correct).map(l => l.item.pt))];
+  const pct = asked ? Math.round(right / asked * 100) : 0;
+
+  $("done-head").innerHTML = "Até <em>amanhã.</em>";
+  $("done-sub").textContent = asked
+    ? `${right} of ${asked} right. ${pct >= 85 ? "That was a strong one."
+        : pct >= 65 ? "Solid — the misses come back tomorrow."
+        : "The hard ones will lead tomorrow's session."}`
+    : "Nothing answered this time.";
+
+  const nextDue = ITEMS.filter(i => isSeen(i.id) && S.items[i.id].due === t + 1).length;
+  $("tally").innerHTML = [
+    ["Answered", asked],
+    ["Correct", right + " (" + pct + "%)"],
+    ["New words met", learned.length],
+    ["Coming back tomorrow", nextDue],
+    ["Streak", S.streak + (S.streak === 1 ? " day" : " days")]
+  ].map(([k, v]) => `<div class="tally-row"><span>${k}</span><b>${esc(v)}</b></div>`).join("");
+
+  let chips = "";
+  if (learned.length) chips += `<p class="eyebrow" style="margin:22px 0 0">New today</p>
+    <div class="chips">${learned.map(w => `<span class="chip">${esc(w)}</span>`).join("")}</div>`;
+  if (stuck.length) chips += `<p class="eyebrow" style="margin:18px 0 0">Still shaky</p>
+    <div class="chips">${stuck.map(w => `<span class="chip hard">${esc(w)}</span>`).join("")}</div>`;
+  $("done-chips").innerHTML = chips;
+
+  const open = unlockedUpTo();
+  $("done-fine").textContent = open <= UNITS.length
+    ? `Open so far: units 1–${open} of ${UNITS.length}. The next unlocks when three quarters of this one is solid.`
+    : "Every unit is open.";
+  show("s-done");
+}
+$("done-home").addEventListener("click", renderHome);
+
+/* ── Progress sheet ────────────────────────────────────────────────────── */
+$("go-prog").addEventListener("click", () => {
+  const seen  = ITEMS.filter(i => isSeen(i.id)).length;
+  const known = ITEMS.filter(i => isKnown(i.id)).length;
+  const h = S.history.slice(-7);
+  const acc = h.reduce((a, b) => a + b.asked, 0)
+    ? Math.round(h.reduce((a, b) => a + b.right, 0) / h.reduce((a, b) => a + b.asked, 0) * 100)
+    : 0;
+  $("prog-tally").innerHTML = [
+    ["Mornings done", S.days],
+    ["Current streak", S.streak + (S.streak === 1 ? " day" : " days")],
+    ["Words met", seen + " of " + ITEMS.length],
+    ["Words solid", known + " of " + ITEMS.length],
+    ["Still firming up", shakyCount()],
+    ["Accuracy, last 7 sessions", acc + "%"],
+    ["Units open", unlockedUpTo() + " of " + UNITS.length]
+  ].map(([k, v]) => `<div class="tally-row"><span>${k}</span><b>${esc(v)}</b></div>`).join("");
+  $("backup").value = JSON.stringify(S);
+  $("prog-msg").textContent = "";
+  show("s-prog");
+});
+$("prog-close").addEventListener("click", renderHome);
+
+$("restore").addEventListener("click", () => {
+  try {
+    const next = JSON.parse($("backup").value);
+    if (!next || typeof next !== "object" || !("items" in next)) throw new Error("not progress data");
+    S = Object.assign(blank(), next);
+    save(); applyTheme();
+    $("prog-msg").textContent = "Restored. " + Object.keys(S.items).length + " words brought back.";
+  } catch (e) {
+    $("prog-msg").textContent = "That text isn't a progress backup — paste the whole block, including the braces.";
+  }
+});
+$("reset").addEventListener("click", function () {
+  if (this.dataset.armed) {
+    S = blank(); save(); applyTheme(); renderHome();
+  } else {
+    this.dataset.armed = "1";
+    this.textContent = "Tap again to erase everything";
+    $("prog-msg").textContent = "This clears every word and the streak. There is no undo.";
+  }
+});
+
+renderHome();
+</script>
+</body>
+</html>
